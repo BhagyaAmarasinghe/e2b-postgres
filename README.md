@@ -35,7 +35,7 @@ PostgreSQL setup for GCP using Cloud SQL for E2B
 ## Configuration
 
 - **Database**: `e2bdb`
-- **User**: `e2b_user`
+- **User**: `postgres` (required - E2B migrations expect this user)
 - **Region**: `us-east4`
 - **Zone**: `us-east4-b`
 - **Instance Type**: `db-f1-micro` (cheapest option)
