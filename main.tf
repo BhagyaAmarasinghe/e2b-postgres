@@ -112,7 +112,13 @@ module "postgresql_db" {
   additional_users = []
 
   # Additional databases
-  additional_databases = []
+  additional_databases = [
+    {
+      name      = var.database_name
+      charset   = "UTF8"
+      collation = "en_US.UTF8"
+    }
+  ]
 
   # Deletion protection
   deletion_protection = false # Allow deletion for development
