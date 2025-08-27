@@ -1,0 +1,37 @@
+# Copy this file to terraform.tfvars and update the values
+
+# Required: Your GCP Project ID
+project_id = "your-gcp-project-id"
+
+# Optional: Override default region (us-east4)
+# region = "us-east4"
+
+# Optional: Override default zone (us-east4-b)
+# zone = "us-east4-b"
+
+# Optional: Override default database instance name
+# database_name = "postgres-minimal"
+
+# Optional: Override default database user name
+# db_user_name = "postgres"
+
+# Optional: Customize authorized networks (default allows all IPs - not recommended for production)
+# For production, restrict to specific IP ranges:
+# authorized_networks = [
+#   {
+#     name  = "office-network"
+#     value = "203.0.113.0/24"
+#   },
+#   {
+#     name  = "home-network"
+#     value = "198.51.100.0/24"
+#   }
+# ]
+
+# For development/testing (default - allows all IPs):
+# authorized_networks = [
+#   {
+#     name  = "allow-all"
+#     value = "0.0.0.0/0"
+#   }
+# ]
